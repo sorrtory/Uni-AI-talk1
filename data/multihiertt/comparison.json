@@ -1,0 +1,424 @@
+{
+  "dev_sha256": "0100d9d6832901d0c8ffa3141e548e51c98ecf3ac144407f90d8182ab3bcb0a7",
+  "selection": "Manual review of gold evidence before inference. Multi-table: four cross-table conditions and four arithmetic combinations. Table-and-text: distinct operands from the annotated table and a paragraph. Single-fragment: numeric reference is printed in a single annotated table cell. Excludes all six pilot questions.",
+  "questions": [
+    {
+      "question_id": "68b1ad2c874542ffa0a9e0d85e11481c",
+      "kind": "multi-table",
+      "document_id": "document_1",
+      "question": "In the year with the most Expected volatility of Conversion Feature in Table 0, what is the growth rate of Net credit losses in Table 2?",
+      "table_ids": [
+        "document_1_table_0",
+        "document_1_table_1",
+        "document_1_table_2"
+      ],
+      "reference": 1.95806,
+      "program": "subtract(917,310), divide(#0,310)",
+      "table_evidence": [
+        "2-10-2",
+        "2-10-3",
+        "0-6-1",
+        "0-6-2"
+      ],
+      "text_evidence": [
+        2
+      ]
+    },
+    {
+      "question_id": "03bc78ef8c694edeb9051490ff7b1e03",
+      "kind": "multi-table",
+      "document_id": "document_2",
+      "question": "In the year with largest amount of Granted of Shares in Table 3, what's the increasing rate of Net reserves in Table 4?",
+      "table_ids": [
+        "document_2_table_0",
+        "document_2_table_1",
+        "document_2_table_2",
+        "document_2_table_3",
+        "document_2_table_4"
+      ],
+      "reference": -0.00156,
+      "program": "subtract(319.1,319.6), divide(#0,319.6)",
+      "table_evidence": [
+        "4-4-2",
+        "4-4-3",
+        "3-7-1",
+        "3-7-3",
+        "3-7-5"
+      ],
+      "text_evidence": [
+        39,
+        60
+      ]
+    },
+    {
+      "question_id": "123739b8e88a457cac5414dbbe382d4e",
+      "kind": "multi-table",
+      "document_id": "document_3",
+      "question": "What's the average of the Property and equipment, net in the years where Basic weighted average common shares outstanding greater than 395000 ? (in thousand)",
+      "table_ids": [
+        "document_3_table_0",
+        "document_3_table_1",
+        "document_3_table_2"
+      ],
+      "reference": 4332598.0,
+      "program": "add(4981722,3683474), divide(#0,2)",
+      "table_evidence": [
+        "2-5-2",
+        "2-5-3",
+        "0-2-2",
+        "0-2-3"
+      ],
+      "text_evidence": [
+        0
+      ]
+    },
+    {
+      "question_id": "7d7a0ea7c30247cb9f67eea9bdae6b98",
+      "kind": "multi-table",
+      "document_id": "document_4",
+      "question": "What's the average of the Total deferred tax liabilities in the years where Long-term deferred income taxes is greater than 0? (in thousand)",
+      "table_ids": [
+        "document_4_table_0",
+        "document_4_table_1",
+        "document_4_table_2",
+        "document_4_table_3",
+        "document_4_table_4"
+      ],
+      "reference": 58097.0,
+      "program": "add(71020,45174), divide(#0,const_2)",
+      "table_evidence": [
+        "3-14-1",
+        "3-14-2",
+        "4-3-1",
+        "4-3-2"
+      ],
+      "text_evidence": [
+        40,
+        46
+      ]
+    },
+    {
+      "question_id": "0c1662076fa443dfb1daaa456b481b70",
+      "kind": "multi-table",
+      "document_id": "document_5",
+      "question": "What is the total amount of Noninterest income of 2015 Quarters Fourth, Net income of Change Fiscal Year 2019, and Total revenue, net of interest expense of 2016 Quarters Second ?",
+      "table_ids": [
+        "document_5_table_0",
+        "document_5_table_1",
+        "document_5_table_2"
+      ],
+      "reference": 1394193.0,
+      "program": "add(9896.0,1363011.0), add(#0,21286.0)",
+      "table_evidence": [
+        "1-4-5",
+        "0-3-1",
+        "1-5-3"
+      ],
+      "text_evidence": [
+        19
+      ]
+    },
+    {
+      "question_id": "42f8fa6f2d4d407dba7669fc646fb415",
+      "kind": "multi-table",
+      "document_id": "document_6",
+      "question": "What's the sum of Software and IT maintenance expenses of 2017, Customer deposits of Less Than 1 Year, and Client claims and refunds of 2016 ?",
+      "table_ids": [
+        "document_6_table_0",
+        "document_6_table_1",
+        "document_6_table_2",
+        "document_6_table_3"
+      ],
+      "reference": 588374.0,
+      "program": "add(37582.0,511010.0), add(#0,39782.0)",
+      "table_evidence": [
+        "3-5-1",
+        "2-2-2",
+        "3-3-2"
+      ],
+      "text_evidence": [
+        52,
+        75
+      ]
+    },
+    {
+      "question_id": "2c9eae2e3350470e8a767e096f14df75",
+      "kind": "multi-table",
+      "document_id": "document_7",
+      "question": "What is the average amount of Client deposits of Average Balance Year Ended December 31, 2014, and U.S. of As of December 31, 2014 ?",
+      "table_ids": [
+        "document_7_table_0",
+        "document_7_table_1",
+        "document_7_table_2"
+      ],
+      "reference": 91189.0,
+      "program": "add(167470.0,14908.0), divide(#0,const_2)",
+      "table_evidence": [
+        "2-2-3",
+        "1-3-1"
+      ],
+      "text_evidence": [
+        46,
+        20
+      ]
+    },
+    {
+      "question_id": "604b774a72a4491ca53b677a1213c931",
+      "kind": "multi-table",
+      "document_id": "document_8",
+      "question": "What is the average amount of Earnings from operations of 2015, and Pension and other postretirement cash requirements of After 5years ?",
+      "table_ids": [
+        "document_8_table_0",
+        "document_8_table_1",
+        "document_8_table_2"
+      ],
+      "reference": 10497.0,
+      "program": "add(4284.0,16710.0), divide(#0,const_2)",
+      "table_evidence": [
+        "2-3-3",
+        "1-3-5"
+      ],
+      "text_evidence": [
+        37
+      ]
+    },
+    {
+      "question_id": "0565d8b781a14a29852db42ceaf3644e",
+      "kind": "table-and-text",
+      "document_id": "document_9",
+      "question": "what is the money pool activity use of operating cash flows as a percentage of receivables from the money pool in 2003?",
+      "table_ids": [
+        "document_9_table_0",
+        "document_9_table_1",
+        "document_9_table_2"
+      ],
+      "reference": 0.62946,
+      "program": "divide(19064,const_1000), divide(12.0,#0)",
+      "table_evidence": [
+        "0-2-1"
+      ],
+      "text_evidence": [
+        15,
+        17
+      ]
+    },
+    {
+      "question_id": "67115ba1c5db4c8fa4b7aaa8865821cb",
+      "kind": "table-and-text",
+      "document_id": "document_10",
+      "question": "the specific reserves in the alll as of december 31 , 2012 were what percent of the tdr portfolio?",
+      "table_ids": [
+        "document_10_table_0",
+        "document_10_table_1",
+        "document_10_table_2",
+        "document_10_table_3"
+      ],
+      "reference": 0.20532,
+      "program": "divide(587,2859)",
+      "table_evidence": [
+        "3-7-1"
+      ],
+      "text_evidence": [
+        46,
+        47
+      ]
+    },
+    {
+      "question_id": "3d4066629bf14378be37d98d2dfc64ef",
+      "kind": "table-and-text",
+      "document_id": "document_11",
+      "question": "what is the ratio of the decrease in the retained earnings to the to the beginning amount of unrecognized tax benefits in 2007",
+      "table_ids": [
+        "document_11_table_0",
+        "document_11_table_1",
+        "document_11_table_2"
+      ],
+      "reference": 0.52857,
+      "program": "divide(37,70)",
+      "table_evidence": [
+        "0-0-1"
+      ],
+      "text_evidence": [
+        9
+      ]
+    },
+    {
+      "question_id": "417efd8e13d8479591443c95c88a04fa",
+      "kind": "table-and-text",
+      "document_id": "document_12",
+      "question": "what is the average price of the increased electricity usage per gwh?",
+      "table_ids": [
+        "document_12_table_0",
+        "document_12_table_1",
+        "document_12_table_2",
+        "document_12_table_3"
+      ],
+      "reference": 18068.83365,
+      "program": "multiply(18.9,const_1000000), divide(#0,1046)",
+      "table_evidence": [
+        "2-2-1"
+      ],
+      "text_evidence": [
+        25
+      ]
+    },
+    {
+      "question_id": "86f31e964fb14d2e8c00070ea9c07c1d",
+      "kind": "table-and-text",
+      "document_id": "document_13",
+      "question": "for the blackrock common stock equivalent shares at december 31 , 2015 , accounted for under the equity method , what was the cost per share in dollars?",
+      "table_ids": [
+        "document_13_table_0",
+        "document_13_table_1",
+        "document_13_table_2"
+      ],
+      "reference": 189.31429,
+      "program": "divide(6626,35)",
+      "table_evidence": [
+        "1-1-1"
+      ],
+      "text_evidence": [
+        27
+      ]
+    },
+    {
+      "question_id": "90641e4d55e6402e819a770fa5a6d64c",
+      "kind": "table-and-text",
+      "document_id": "document_14",
+      "question": "how much of total minimum lease payments ( in millions ) are not due to assets under construction?",
+      "table_ids": [
+        "document_14_table_0",
+        "document_14_table_1",
+        "document_14_table_2"
+      ],
+      "reference": 539.0,
+      "program": "subtract(703,164)",
+      "table_evidence": [
+        "2-8-1"
+      ],
+      "text_evidence": [
+        52
+      ]
+    },
+    {
+      "question_id": "a60e6202dde64cbb9c7eb29ed5fd3fe2",
+      "kind": "table-and-text",
+      "document_id": "document_15",
+      "question": "containerboards net sales represented what percentage of industrial packaging sales in 2005?",
+      "table_ids": [
+        "document_15_table_0",
+        "document_15_table_1",
+        "document_15_table_2",
+        "document_15_table_3"
+      ],
+      "reference": 0.18136,
+      "program": "divide(895,4935)",
+      "table_evidence": [
+        "3-1-1"
+      ],
+      "text_evidence": [
+        111,
+        120,
+        122,
+        126
+      ]
+    },
+    {
+      "question_id": "f9c419c21ee8451c88e6eebfba064b25",
+      "kind": "table-and-text",
+      "document_id": "document_16",
+      "question": "what is the ratio of perfomance shares as a percent of the total number of granted shares?",
+      "table_ids": [
+        "document_16_table_0",
+        "document_16_table_1",
+        "document_16_table_2",
+        "document_16_table_3",
+        "document_16_table_4",
+        "document_16_table_5"
+      ],
+      "reference": 0.31231,
+      "program": "divide(203298,650942)",
+      "table_evidence": [
+        "0-1-1",
+        "0-1-2",
+        "0-2-1"
+      ],
+      "text_evidence": [
+        4
+      ]
+    },
+    {
+      "question_id": "b38dbd91c31e4a4daadf404d7af083fb",
+      "kind": "single-fragment",
+      "document_id": "document_17",
+      "question": "What is the value of the BALANCE, DECEMBER 31, 2007 for the Treasury Stock ? (in million)",
+      "table_ids": [
+        "document_17_table_0",
+        "document_17_table_1",
+        "document_17_table_2"
+      ],
+      "reference": "2481",
+      "program": "",
+      "table_evidence": [
+        "2-21-5"
+      ],
+      "text_evidence": []
+    },
+    {
+      "question_id": "5c5c3b2f98714131847fafe3c1faad6b",
+      "kind": "single-fragment",
+      "document_id": "document_18",
+      "question": "What is the sum of Noninterest expense in 2016? (in million)",
+      "table_ids": [
+        "document_18_table_0",
+        "document_18_table_1",
+        "document_18_table_2",
+        "document_18_table_3"
+      ],
+      "reference": "2547",
+      "program": "",
+      "table_evidence": [
+        "0-5-1"
+      ],
+      "text_evidence": []
+    },
+    {
+      "question_id": "b6ce77c015fa412085012b054696bffa",
+      "kind": "single-fragment",
+      "document_id": "document_19",
+      "question": "Without Level 1 and Level 2, how much of Assets is there in total in 2017?",
+      "table_ids": [
+        "document_19_table_0",
+        "document_19_table_1",
+        "document_19_table_2",
+        "document_19_table_3",
+        "document_19_table_4"
+      ],
+      "reference": "304",
+      "program": "",
+      "table_evidence": [
+        "2-5-3"
+      ],
+      "text_evidence": []
+    },
+    {
+      "question_id": "0909a22ed7414d37a22ab276120b65c9",
+      "kind": "single-fragment",
+      "document_id": "document_20",
+      "question": "what is the highest total amount of Net sales ?",
+      "table_ids": [
+        "document_20_table_0",
+        "document_20_table_1",
+        "document_20_table_2",
+        "document_20_table_3",
+        "document_20_table_4"
+      ],
+      "reference": "3798.1",
+      "program": "",
+      "table_evidence": [
+        "1-3-1"
+      ],
+      "text_evidence": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+data/.tablerag-*/
+data/multihiertt/train.json
+data/multihiertt/dev.json
+data/multihiertt/*.zip
+data/multihiertt/.download-*/
+data/multihiertt/*evidence.json
+*.sqlite*
+results/reproduction*.jsonl

@@ -1,0 +1,1262 @@
+{
+  "source": "train.json",
+  "source_sha256": "dc17d75b5b3d155a44522bf8f9c2660afea60c7f5cf55048ccf0f927332f99c7",
+  "seed": 42,
+  "model": "qwen/qwen3.7-flash",
+  "selection": "20 per group, one question per report, excluding all pilot reports. Use only gold annotations and source documents for selection.",
+  "questions": [
+    {
+      "question_id": "c2b27c590d7e4154bd0d301c5254ce0c",
+      "kind": "single-fragment",
+      "document_id": "document_1",
+      "question": "What is the value of the Total at Fair Value in terms of Closed Block Division for Total assets as of December 31, 2018? (in million)",
+      "table_ids": [
+        "document_1_table_0",
+        "document_1_table_1",
+        "document_1_table_2"
+      ],
+      "reference": "41633",
+      "program": "",
+      "table_evidence": [
+        "2-18-3"
+      ],
+      "text_evidence": [],
+      "report_sha256": "ec29027e2464bb944900b41e40f14b2558d126f200f5a822384c003ef23670b2"
+    },
+    {
+      "question_id": "dc33381995294d32875b60dbcb84b14f",
+      "kind": "table-and-text",
+      "document_id": "document_2",
+      "question": "what was the ratio of the net income to the revenues in 2010",
+      "table_ids": [
+        "document_2_table_0",
+        "document_2_table_1",
+        "document_2_table_2",
+        "document_2_table_3",
+        "document_2_table_4"
+      ],
+      "reference": 0.00444,
+      "program": "divide(2.4,540.2)",
+      "table_evidence": [
+        "4-1-1"
+      ],
+      "text_evidence": [
+        49
+      ],
+      "report_sha256": "6465a5a2d5ae1da1d1ee504a148d68b12ebc2a601376d42e6150a70ff02df46b"
+    },
+    {
+      "question_id": "0ce78b0bde5f44e1a465b7a076bcabe7",
+      "kind": "multi-table",
+      "document_id": "document_3",
+      "question": "What's the average of Digital Marketing of Fiscal2014, and Sales and marketing of Fiscal2010 ?",
+      "table_ids": [
+        "document_3_table_0",
+        "document_3_table_1",
+        "document_3_table_2"
+      ],
+      "reference": 1299.7,
+      "program": "add(1355.2,1244.2), divide(#0,const_2)",
+      "table_evidence": [
+        "2-3-1",
+        "1-3-2"
+      ],
+      "text_evidence": [],
+      "report_sha256": "cdf366c65d085b6796518b214c13eec9dd071344b31031d2910f41382acb673d"
+    },
+    {
+      "question_id": "2cb5964bef7547d9aee78188b2903f8e",
+      "kind": "single-fragment",
+      "document_id": "document_4",
+      "question": "What's the Total Number of Buildings in Crystal City?",
+      "table_ids": [
+        "document_4_table_0",
+        "document_4_table_1",
+        "document_4_table_2"
+      ],
+      "reference": "28",
+      "program": "",
+      "table_evidence": [
+        "0-10-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "8680618aa356b87b6d7441b7bcf9f9afbf00de02d11dd97da1d65303f663f96f"
+    },
+    {
+      "question_id": "24f6167d1d76404b9eaf6142a7503319",
+      "kind": "table-and-text",
+      "document_id": "document_5",
+      "question": "what percent of the share repurchases were in the fourth quarter?",
+      "table_ids": [
+        "document_5_table_0",
+        "document_5_table_1",
+        "document_5_table_2",
+        "document_5_table_3",
+        "document_5_table_4"
+      ],
+      "reference": 0.23466,
+      "program": "divide(7751987,33035204)",
+      "table_evidence": [
+        "4-4-1"
+      ],
+      "text_evidence": [
+        48
+      ],
+      "report_sha256": "a573bed172c519e354d83307e11e9848e5220ff1db8ef596f524ada2f8f549b9"
+    },
+    {
+      "question_id": "c22551fdafdd414493dbd894c78c8aaf",
+      "kind": "multi-table",
+      "document_id": "document_6",
+      "question": "What's the average of Net Debt of 2006, and Tier 1 leverage of Actual Amount ?",
+      "table_ids": [
+        "document_6_table_0",
+        "document_6_table_1",
+        "document_6_table_2",
+        "document_6_table_3"
+      ],
+      "reference": 8397.0,
+      "program": "add(1469.0,15325.0), divide(#0,const_2)",
+      "table_evidence": [
+        "3-3-2",
+        "2-6-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "fe0a612984813ecc2dce86bbb67febf5f800c80850f10c5435cacb61a299006e"
+    },
+    {
+      "question_id": "3a4a2262f2cf48c89b1fff2616d07560",
+      "kind": "single-fragment",
+      "document_id": "document_7",
+      "question": "What is the value of the Working capital for 2007 as As the chart 2 shows? (in million)",
+      "table_ids": [
+        "document_7_table_0",
+        "document_7_table_1",
+        "document_7_table_2"
+      ],
+      "reference": "194.5",
+      "program": "",
+      "table_evidence": [
+        "2-16-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "78ef556b31c9734c985357cb4ff62941d48c99264a34842a3a60d2b8e0a63161"
+    },
+    {
+      "question_id": "838794708c474978945a5b639661ecb3",
+      "kind": "table-and-text",
+      "document_id": "document_8",
+      "question": "What's the average of U.S. government and agency securities and Corporate securities, trading loans and other and Equity securities in 2008? (in miilion)",
+      "table_ids": [
+        "document_8_table_0",
+        "document_8_table_1",
+        "document_8_table_2",
+        "document_8_table_3"
+      ],
+      "reference": 46324.66667,
+      "program": "add(84660,34056), add(#0,20258), divide(#1,3)",
+      "table_evidence": [
+        "0-3-1",
+        "0-4-1",
+        "0-5-1"
+      ],
+      "text_evidence": [
+        0
+      ],
+      "report_sha256": "1f8f29e577295740ac997cecb0ba5bd096406df33599f9f0da4ad043146ca677"
+    },
+    {
+      "question_id": "796e39be2bf3439dbb62e7452b4e5b09",
+      "kind": "multi-table",
+      "document_id": "document_9",
+      "question": "What is the average value of Gross margin percentage in Table 3 and Other operating—net of Foreign exchange contracts in Table 1 in 2013? (in million)",
+      "table_ids": [
+        "document_9_table_0",
+        "document_9_table_1",
+        "document_9_table_2",
+        "document_9_table_3"
+      ],
+      "reference": 256.35,
+      "program": "subtract(514.5,1.8), divide(#0,const_2)",
+      "table_evidence": [
+        "3-5-3",
+        "1-4-4"
+      ],
+      "text_evidence": [
+        67,
+        37
+      ],
+      "report_sha256": "18314388dc959c9e11dd2797cf2df891f61a189b7656a4a026b7cd1081c977e6"
+    },
+    {
+      "question_id": "862f09fb26744429ab642ba9df638c70",
+      "kind": "single-fragment",
+      "document_id": "document_10",
+      "question": "What was the value of the Gross Unrealized Gains for Asset-backed securities at December 31, 2017? (in million)",
+      "table_ids": [
+        "document_10_table_0",
+        "document_10_table_1",
+        "document_10_table_2",
+        "document_10_table_3",
+        "document_10_table_4"
+      ],
+      "reference": "278",
+      "program": "",
+      "table_evidence": [
+        "2-11-2"
+      ],
+      "text_evidence": [],
+      "report_sha256": "2557bc25e3d59ab9e5523d322a0bf8075311312deb2c448fd73b192ddf6cbb7a"
+    },
+    {
+      "question_id": "70d27884bccf4ef4bc6bb469fe9a38c9",
+      "kind": "table-and-text",
+      "document_id": "document_11",
+      "question": "in 2012 what was the percent of the securities loaned included in the accounted for at fair value",
+      "table_ids": [
+        "document_11_table_0",
+        "document_11_table_1",
+        "document_11_table_2"
+      ],
+      "reference": 0.01938,
+      "program": "divide(457,23582)",
+      "table_evidence": [
+        "2-4-1"
+      ],
+      "text_evidence": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "report_sha256": "308343de59c8c18e14ccf2a0c8a586c6917e90680da911f7b0d3ec4f4001e5ac"
+    },
+    {
+      "question_id": "5c956eb4ef0e4a36817e768db8603477",
+      "kind": "multi-table",
+      "document_id": "document_12",
+      "question": "What is the growing rate of Accounts payable (d) in Table 2 in the year with the most Automotive cost of sales for Successor in Table 3?",
+      "table_ids": [
+        "document_12_table_0",
+        "document_12_table_1",
+        "document_12_table_2",
+        "document_12_table_3"
+      ],
+      "reference": 0.28244,
+      "program": "subtract(168,131), divide(#0,131)",
+      "table_evidence": [
+        "2-7-1",
+        "2-7-2",
+        "3-2-1",
+        "3-2-3"
+      ],
+      "text_evidence": [
+        28
+      ],
+      "report_sha256": "f1970e69923612f251b216812dc621f09c3aef6c865ca1a441d461e0e50512ee"
+    },
+    {
+      "question_id": "1998071d9480480bb655722717411124",
+      "kind": "single-fragment",
+      "document_id": "document_13",
+      "question": "What is the Fair Value for the Corporate securities in 2009? (in million)",
+      "table_ids": [
+        "document_13_table_0",
+        "document_13_table_1",
+        "document_13_table_2",
+        "document_13_table_3"
+      ],
+      "reference": "751",
+      "program": "",
+      "table_evidence": [
+        "2-5-4"
+      ],
+      "text_evidence": [],
+      "report_sha256": "5d25712e12f5902bdd95ae22b04a51581de1e3c3f1e7b48e36ae154b6fa05fe5"
+    },
+    {
+      "question_id": "b86b4d90564e40e991a7b7a553be89b7",
+      "kind": "table-and-text",
+      "document_id": "document_14",
+      "question": "what is the reduction of income tax expense as a percentage of net revenue in 2016?",
+      "table_ids": [
+        "document_14_table_0",
+        "document_14_table_1",
+        "document_14_table_2",
+        "document_14_table_3",
+        "document_14_table_4",
+        "document_14_table_5"
+      ],
+      "reference": 0.03852,
+      "program": "divide(238,6179)",
+      "table_evidence": [
+        "5-1-1"
+      ],
+      "text_evidence": [
+        68
+      ],
+      "report_sha256": "98d81850ce04895a312f5eb0f93a759b32acd9830abc75dcd5720b987367298a"
+    },
+    {
+      "question_id": "81e9d6860b094a7fb01cd12cfea1de29",
+      "kind": "multi-table",
+      "document_id": "document_15",
+      "question": "What is the average value of Interest expense in Table 3 and Income tax benefit in Table 1 in 2007? (in million)",
+      "table_ids": [
+        "document_15_table_0",
+        "document_15_table_1",
+        "document_15_table_2",
+        "document_15_table_3"
+      ],
+      "reference": 455.0,
+      "program": "add(875,35), divide(#0,const_2)",
+      "table_evidence": [
+        "3-14-2",
+        "1-6-1"
+      ],
+      "text_evidence": [
+        44
+      ],
+      "report_sha256": "48c4dc6ce8fcbfee3c7f2172b8aedf6847bff348da2740567c324938c4edafd4"
+    },
+    {
+      "question_id": "74b1e40f78434961b789ad88105fc6d2",
+      "kind": "single-fragment",
+      "document_id": "document_16",
+      "question": "What is the Amount of the Total conduit assets in 2007? (in billion)",
+      "table_ids": [
+        "document_16_table_0",
+        "document_16_table_1",
+        "document_16_table_2"
+      ],
+      "reference": "28.76",
+      "program": "",
+      "table_evidence": [
+        "0-13-3"
+      ],
+      "text_evidence": [],
+      "report_sha256": "513c20211a6e6aa253b252e46b538d55a08edce5823d4c084aaa9c18c6bd5d9c"
+    },
+    {
+      "question_id": "824fcd003a3d4f95b6ee38f0091643a7",
+      "kind": "table-and-text",
+      "document_id": "document_17",
+      "question": "as of december 31 , 2011 what was the percent of space not leased space in alpharetta , georgia .",
+      "table_ids": [
+        "document_17_table_0",
+        "document_17_table_1",
+        "document_17_table_2"
+      ],
+      "reference": 0.63462,
+      "program": "divide(165000,260000)",
+      "table_evidence": [
+        "1-1-1"
+      ],
+      "text_evidence": [
+        21
+      ],
+      "report_sha256": "70df02fb7785bb9029a74572a4d3b64e535460120ff1b373db641fe998517968"
+    },
+    {
+      "question_id": "80d49b80d95643a7b780044ba5fd6cdb",
+      "kind": "multi-table",
+      "document_id": "document_18",
+      "question": "What is the average amount of Provision for credit losses of Summary Income Statement 2011, and Price risk on mortgage banking production income of 2009 ?",
+      "table_ids": [
+        "document_18_table_0",
+        "document_18_table_1",
+        "document_18_table_2",
+        "document_18_table_3",
+        "document_18_table_4"
+      ],
+      "reference": 11154.0,
+      "program": "add(13410.0,8898.0), divide(#0,const_2)",
+      "table_evidence": [
+        "4-5-2",
+        "2-1-3"
+      ],
+      "text_evidence": [],
+      "report_sha256": "81cff8f078d84f21fec89c45b64dcb630e786b463c6eb76b84128fa6f6971400"
+    },
+    {
+      "question_id": "7cbbdc768e9d40a4a06ab2cbf4c44b10",
+      "kind": "single-fragment",
+      "document_id": "document_19",
+      "question": "As As the chart 1 shows,in 2007, what is the Annual Lifts for the Top 10 Intermodal Terminals Dallas, Texas?",
+      "table_ids": [
+        "document_19_table_0",
+        "document_19_table_1",
+        "document_19_table_2",
+        "document_19_table_3",
+        "document_19_table_4",
+        "document_19_table_5"
+      ],
+      "reference": "292000",
+      "program": "",
+      "table_evidence": [
+        "1-7-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "8a497fe6a6195a661266bdfd0d2d372c783dd5552deb25e13edf1ae329ad65e0"
+    },
+    {
+      "question_id": "837e80abd19343faa2bdff564b682773",
+      "kind": "table-and-text",
+      "document_id": "document_20",
+      "question": "what percent of owned facilities are in the us?",
+      "table_ids": [
+        "document_20_table_0",
+        "document_20_table_1",
+        "document_20_table_2"
+      ],
+      "reference": 0.49383,
+      "program": "divide(40,81)",
+      "table_evidence": [
+        "2-1-1"
+      ],
+      "text_evidence": [
+        78,
+        79,
+        84
+      ],
+      "report_sha256": "9d94db6f7efba8bf908886ce857065b1fc29e4dec1fb3784a239b38a7798bf0c"
+    },
+    {
+      "question_id": "f911e9f9f4f64cc287160a947ea451e1",
+      "kind": "multi-table",
+      "document_id": "document_21",
+      "question": "What is the total amount of Comprehensive income of 2014, Net earnings of 2017 Discontinued Operations, and Net income of 2013 ?",
+      "table_ids": [
+        "document_21_table_0",
+        "document_21_table_1",
+        "document_21_table_2"
+      ],
+      "reference": 10493.0,
+      "program": "add(3154.0,5217.0), add(#0,2122.0)",
+      "table_evidence": [
+        "0-5-2",
+        "2-2-4",
+        "0-1-3"
+      ],
+      "text_evidence": [
+        31
+      ],
+      "report_sha256": "8087b79a2873d65ab4712d89f98009bec75d43aa46735d35c269c2229a9c16e2"
+    },
+    {
+      "question_id": "2326b0af33134c47ad0aea7c23a73663",
+      "kind": "single-fragment",
+      "document_id": "document_22",
+      "question": "What's the total amount of U.S. commercial, Commercial real estate,Commercial lease financing and Non-U.S. commercial in terms of Net Charge-offs in 2011? (in dollars in millions)",
+      "table_ids": [
+        "document_22_table_0",
+        "document_22_table_1",
+        "document_22_table_2",
+        "document_22_table_3",
+        "document_22_table_4",
+        "document_22_table_5"
+      ],
+      "reference": "1318",
+      "program": "",
+      "table_evidence": [
+        "5-7-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "08999b9bb2f2158203d28a8800ddaebee088d3ce7ec67e2bd4edbaaa6de19ef1"
+    },
+    {
+      "question_id": "421a30d802b14b56bdffe0eba57e568b",
+      "kind": "table-and-text",
+      "document_id": "document_23",
+      "question": "what was the percent of net sales attributable to the f-35 lrip contracts included in the 2012 sales",
+      "table_ids": [
+        "document_23_table_0",
+        "document_23_table_1",
+        "document_23_table_2"
+      ],
+      "reference": 0.04982,
+      "program": "divide(745,14953)",
+      "table_evidence": [
+        "2-1-1"
+      ],
+      "text_evidence": [
+        36
+      ],
+      "report_sha256": "dfa5798018e4c120ec91e51616188e89359fa58283415e1e99677e402fd40fdc"
+    },
+    {
+      "question_id": "46443bbe75f0404aab85d0ad6829f27a",
+      "kind": "multi-table",
+      "document_id": "document_24",
+      "question": "What is the average amount of VIE tenants—DFLs of Carrying Amount, and Operating expenses of SHOP ?",
+      "table_ids": [
+        "document_24_table_0",
+        "document_24_table_1",
+        "document_24_table_2",
+        "document_24_table_3",
+        "document_24_table_4",
+        "document_24_table_5"
+      ],
+      "reference": 498939.0,
+      "program": "add(583566.0,414312.0), divide(#0,const_2)",
+      "table_evidence": [
+        "4-2-3",
+        "5-2-2"
+      ],
+      "text_evidence": [
+        92,
+        118
+      ],
+      "report_sha256": "0cff07a84cee78032d54e44f8adba77cbeb4e999e03331b905abd02dee924fdc"
+    },
+    {
+      "question_id": "819b894a2dfd41ffa545a68c2996b8f9",
+      "kind": "single-fragment",
+      "document_id": "document_25",
+      "question": "What's the Gross Unrealized Gains for Total public equity at December 31, 2009? (in million)",
+      "table_ids": [
+        "document_25_table_0",
+        "document_25_table_1",
+        "document_25_table_2",
+        "document_25_table_3"
+      ],
+      "reference": "440",
+      "program": "",
+      "table_evidence": [
+        "2-8-6"
+      ],
+      "text_evidence": [],
+      "report_sha256": "dd301c78b038fe87aa30a6e8937f0d8a9eb62bdd83d0e3cf69906f3da16fd42e"
+    },
+    {
+      "question_id": "58d3825c645a494d9a92e614931f3a8e",
+      "kind": "table-and-text",
+      "document_id": "document_26",
+      "question": "what was the percentage cumulative total shareholder return on masco common stock for the five year period ended 2013?",
+      "table_ids": [
+        "document_26_table_0",
+        "document_26_table_1",
+        "document_26_table_2",
+        "document_26_table_3"
+      ],
+      "reference": 1.2959,
+      "program": "subtract(229.59,100), divide(#0,100)",
+      "table_evidence": [
+        "3-1-5"
+      ],
+      "text_evidence": [
+        46
+      ],
+      "report_sha256": "e815e0ee7fafb2dff06de57e9a20958870bdca5eb7aa47e4be02cda643b2fe85"
+    },
+    {
+      "question_id": "43ffa1ac41fb4f339d1a5b268a1a1a48",
+      "kind": "multi-table",
+      "document_id": "document_27",
+      "question": "What is the average amount of Net cash provided by operating activities of 2010, and Electric of Estimate 2021 ?",
+      "table_ids": [
+        "document_27_table_0",
+        "document_27_table_1",
+        "document_27_table_2"
+      ],
+      "reference": 1748.5,
+      "program": "add(1008.0,2489.0), divide(#0,const_2)",
+      "table_evidence": [
+        "1-1-3",
+        "0-3-6"
+      ],
+      "text_evidence": [
+        14,
+        3
+      ],
+      "report_sha256": "cf9482cd5e68b77fefa2cf1b9848de668a1e97ef8d93f6ef8b07f2f9f2b364eb"
+    },
+    {
+      "question_id": "7dbcbcc29d454bfca716e7d42df0c5fe",
+      "kind": "single-fragment",
+      "document_id": "document_28",
+      "question": "What was the total amount of Net sales in 2014? (in million)",
+      "table_ids": [
+        "document_28_table_0",
+        "document_28_table_1",
+        "document_28_table_2"
+      ],
+      "reference": "1459",
+      "program": "",
+      "table_evidence": [
+        "1-3-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "143de962ba49e3e548b218c50a06ea695e059cb6c6b8c7869bfd8b610fddc8da"
+    },
+    {
+      "question_id": "7fb1c887bf8e45188213d314fd450d25",
+      "kind": "table-and-text",
+      "document_id": "document_29",
+      "question": "assuming 2010 accrued casualty costs were completely repaired in the following year , ,what would the repairs and maintenance expense increase to for 2011 in millions?",
+      "table_ids": [
+        "document_29_table_0",
+        "document_29_table_1",
+        "document_29_table_2"
+      ],
+      "reference": 2525.0,
+      "program": "multiply(2.2,const_1000), add(325,#0)",
+      "table_evidence": [
+        "2-5-2",
+        "2-1-1",
+        "2-1-2"
+      ],
+      "text_evidence": [
+        65
+      ],
+      "report_sha256": "30f851bdaf526080ffceb5846c8b0255848acfd900436a0f86ec5eab6b630584"
+    },
+    {
+      "question_id": "d85bab562d8d4f8a9bf23722f7e59bb4",
+      "kind": "multi-table",
+      "document_id": "document_30",
+      "question": "What's the sum of Income before income taxes of 2013, Outstanding at December 31, 2006 of Options, and Risk Solutions of 2013 ?",
+      "table_ids": [
+        "document_30_table_0",
+        "document_30_table_1",
+        "document_30_table_2"
+      ],
+      "reference": 8362198.0,
+      "program": "add(1538.0,8359120.0), add(#0,1540.0)",
+      "table_evidence": [
+        "0-9-1",
+        "1-9-1",
+        "0-2-1"
+      ],
+      "text_evidence": [
+        31,
+        2
+      ],
+      "report_sha256": "2e625b454718683d210dc60231f03d94f84a6fb06d90cbd3412aed25cfd75a62"
+    },
+    {
+      "question_id": "98890b54801b4263a3a9006b88c7a883",
+      "kind": "single-fragment",
+      "document_id": "document_31",
+      "question": "What is the Fair Value As of December 31, 2006 for Financial assets with interest rate risk:Commercial loans ? (in million)",
+      "table_ids": [
+        "document_31_table_0",
+        "document_31_table_1",
+        "document_31_table_2"
+      ],
+      "reference": "25225",
+      "program": "",
+      "table_evidence": [
+        "1-5-2"
+      ],
+      "text_evidence": [],
+      "report_sha256": "74c505fc80cf5590ae70325189eeca9af86437d4f851598cb883aa4ddb03d893"
+    },
+    {
+      "question_id": "083c6b2732a34425adad28bb0a0f7d65",
+      "kind": "table-and-text",
+      "document_id": "document_32",
+      "question": "what potion of the r2 acquisition is paid in cash?",
+      "table_ids": [
+        "document_32_table_0",
+        "document_32_table_1",
+        "document_32_table_2",
+        "document_32_table_3",
+        "document_32_table_4"
+      ],
+      "reference": 0.03128,
+      "program": "divide(6900,220600)",
+      "table_evidence": [
+        "1-8-1"
+      ],
+      "text_evidence": [
+        24
+      ],
+      "report_sha256": "2b94413155cc479f7489462319a893ac92d8e3dca243847a7b3f1d99e1ff8be0"
+    },
+    {
+      "question_id": "04042d98ace94933adc63514ae6280e2",
+      "kind": "multi-table",
+      "document_id": "document_33",
+      "question": "What is the growing rate of Xcel Energy Inc. financing costs in the year with the most Coal of xcel energy?",
+      "table_ids": [
+        "document_33_table_0",
+        "document_33_table_1",
+        "document_33_table_2",
+        "document_33_table_3"
+      ],
+      "reference": -0.23077,
+      "program": "add(-0.1,0.13), divide(#0,-0.13)",
+      "table_evidence": [
+        "1-3-5",
+        "3-2-2",
+        "3-2-3"
+      ],
+      "text_evidence": [],
+      "report_sha256": "e78c8dd77eeb7af8df06434e78eb1f9b011eb74c3e9c2f2c1b6f53f144c5ed90"
+    },
+    {
+      "question_id": "edf7640a0c844e6a9cf28c3305fdbfb5",
+      "kind": "single-fragment",
+      "document_id": "document_34",
+      "question": "What was the total amount of Other operating revenues in 2012? (in dollars in millions)",
+      "table_ids": [
+        "document_34_table_0",
+        "document_34_table_1",
+        "document_34_table_2",
+        "document_34_table_3",
+        "document_34_table_4"
+      ],
+      "reference": "20",
+      "program": "",
+      "table_evidence": [
+        "3-11-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "6c48be0d31c7931a0b6817a3c11380e0ad3018885ade2659823d397080ee32e7"
+    },
+    {
+      "question_id": "27827702ee5942239ac394c11f0a42c5",
+      "kind": "table-and-text",
+      "document_id": "document_35",
+      "question": "considering the average exercise price of options , what is the estimated total value of stock options in 2018 , in millions of dollars?",
+      "table_ids": [
+        "document_35_table_0",
+        "document_35_table_1",
+        "document_35_table_2"
+      ],
+      "reference": 241.11,
+      "program": "multiply(9,26.79)",
+      "table_evidence": [
+        "2-3-1"
+      ],
+      "text_evidence": [
+        44
+      ],
+      "report_sha256": "d57c4cd815c5755639dbdfaf9dc11cd055609b635a2a32674957ba5ce4851b27"
+    },
+    {
+      "question_id": "b6c574995f604fa4b970c50665913405",
+      "kind": "multi-table",
+      "document_id": "document_36",
+      "question": "What is the average amount of Other lines of 2012, and Secondary Market Same Store of Year ended December 31, 2015 ?",
+      "table_ids": [
+        "document_36_table_0",
+        "document_36_table_1",
+        "document_36_table_2"
+      ],
+      "reference": 43629.0,
+      "program": "add(2250.0,85008.0), divide(#0,const_2)",
+      "table_evidence": [
+        "0-4-1",
+        "1-2-1"
+      ],
+      "text_evidence": [
+        0,
+        24
+      ],
+      "report_sha256": "80b438246a1a03e8d738c69439954c056347196e54499158e305557c4076830d"
+    },
+    {
+      "question_id": "4c6964d21bfe4133a151a1301a766681",
+      "kind": "single-fragment",
+      "document_id": "document_37",
+      "question": "What is the Number of Shares of the Range of Exercise Prices: $13.19-$19.82 in terms of Options Outstanding As of February 28, 2014? (in thousand)",
+      "table_ids": [
+        "document_37_table_0",
+        "document_37_table_1",
+        "document_37_table_2",
+        "document_37_table_3",
+        "document_37_table_4"
+      ],
+      "reference": "1550",
+      "program": "",
+      "table_evidence": [
+        "2-8-3"
+      ],
+      "text_evidence": [],
+      "report_sha256": "c37574171e311bc5afa5cf11d22d66237d44d8bd3e9093b2bff38e3f41c107d9"
+    },
+    {
+      "question_id": "63b52250b74f4010a04394473d963b42",
+      "kind": "table-and-text",
+      "document_id": "document_38",
+      "question": "what was the dollar amount in millions for net reclassifications for the year ended december 31 , 2013 due to the commercial portfolio?",
+      "table_ids": [
+        "document_38_table_0",
+        "document_38_table_1",
+        "document_38_table_2",
+        "document_38_table_3"
+      ],
+      "reference": 760.35,
+      "program": "multiply(2055,37%)",
+      "table_evidence": [
+        "0-3-1",
+        "0-3-2",
+        "0-5-2"
+      ],
+      "text_evidence": [
+        7,
+        10
+      ],
+      "report_sha256": "5b20d9ee1786b6c4dc48af6295d504741054a4f6815396d7f09789ba1b543ae1"
+    },
+    {
+      "question_id": "dabba3b4bee441429730b6a409c33f94",
+      "kind": "multi-table",
+      "document_id": "document_39",
+      "question": "What's the average of ETBH Capital Trust XIX, XXI, XXII of Face Value, and E*TRADE Securities LLC of December 31, 2011 Net Capital ?",
+      "table_ids": [
+        "document_39_table_0",
+        "document_39_table_1",
+        "document_39_table_2"
+      ],
+      "reference": 102711.5,
+      "program": "add(60000.0,145423.0), divide(#0,const_2)",
+      "table_evidence": [
+        "0-6-1",
+        "1-3-2"
+      ],
+      "text_evidence": [],
+      "report_sha256": "c59e863939411226322a22e8feead2e1f73278ba9396b04897e8739fd9684bdc"
+    },
+    {
+      "question_id": "556fddea436346bf930ddd55e442bfac",
+      "kind": "single-fragment",
+      "document_id": "document_40",
+      "question": "What was the total amount of Life in 2006 for Amount?",
+      "table_ids": [
+        "document_40_table_0",
+        "document_40_table_1",
+        "document_40_table_2",
+        "document_40_table_3"
+      ],
+      "reference": "1524267",
+      "program": "",
+      "table_evidence": [
+        "0-11-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "78c4abba2e7748c275afce002333c69411d1ff717cb91f9906c38adfac8c8350"
+    },
+    {
+      "question_id": "05d81d3d24af452bbbe827d3f0128401",
+      "kind": "table-and-text",
+      "document_id": "document_41",
+      "question": "considering the 2016's special terminations settlements and curtailments , what is the percentage of pension settlement losses concerning the total value?",
+      "table_ids": [
+        "document_41_table_0",
+        "document_41_table_1",
+        "document_41_table_2",
+        "document_41_table_3"
+      ],
+      "reference": 0.87671,
+      "program": "divide(6.4,7.3)",
+      "table_evidence": [
+        "0-2-1"
+      ],
+      "text_evidence": [
+        5,
+        8
+      ],
+      "report_sha256": "38113279ebd034967b965b96e6af1c74da83fd2b87e88ed58110c7439c21fe46"
+    },
+    {
+      "question_id": "159a08e26cbb4166991b1fa4599338dc",
+      "kind": "multi-table",
+      "document_id": "document_42",
+      "question": "What's the average of Cost of sales of 2002, and Furniture and equipment of December 31, 2013 ?",
+      "table_ids": [
+        "document_42_table_0",
+        "document_42_table_1",
+        "document_42_table_2"
+      ],
+      "reference": 108016.0,
+      "program": "add(4139.0,211893.0), divide(#0,const_2)",
+      "table_evidence": [
+        "0-2-3",
+        "1-4-3"
+      ],
+      "text_evidence": [
+        11,
+        39
+      ],
+      "report_sha256": "2e75bc7d9b75c11d5d0ee063d18931f27a1f9350f40392f2dff2506a696de6c0"
+    },
+    {
+      "question_id": "c54db93f16dc4b7e9ae2f6d399c4d7a3",
+      "kind": "single-fragment",
+      "document_id": "document_43",
+      "question": "What is the Face Amount for Premium on Indebtedness?",
+      "table_ids": [
+        "document_43_table_0",
+        "document_43_table_1",
+        "document_43_table_2",
+        "document_43_table_3"
+      ],
+      "reference": "3337",
+      "program": "",
+      "table_evidence": [
+        "3-6-2"
+      ],
+      "text_evidence": [],
+      "report_sha256": "e521a1495b7b63c0107d1c1d75fd3fd947387fc69079bea847ae64af6abb8bf1"
+    },
+    {
+      "question_id": "cf04484156be42d78fe9fa8070891500",
+      "kind": "table-and-text",
+      "document_id": "document_44",
+      "question": "if the companies accounting policy were to include accrued interest and penalties in utp , what would the balance be as of at june 30 2009?",
+      "table_ids": [
+        "document_44_table_0",
+        "document_44_table_1",
+        "document_44_table_2"
+      ],
+      "reference": 6250.0,
+      "program": "add(5518,732)",
+      "table_evidence": [
+        "2-7-1"
+      ],
+      "text_evidence": [
+        59
+      ],
+      "report_sha256": "0181a3922c14492086fcace30f7ddd8196ce893b4c8574401a97533036fdb52a"
+    },
+    {
+      "question_id": "8ee8b41a2b9644aaab48df45dd57df87",
+      "kind": "multi-table",
+      "document_id": "document_45",
+      "question": "What's the average of Distribution of Year Ended December 31, 2015, and Advertising of Year Ended December 31, 2017 ?",
+      "table_ids": [
+        "document_45_table_0",
+        "document_45_table_1",
+        "document_45_table_2",
+        "document_45_table_3",
+        "document_45_table_4"
+      ],
+      "reference": 2355.0,
+      "program": "add(1637.0,3073.0), divide(#0,const_2)",
+      "table_evidence": [
+        "3-3-1",
+        "4-4-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "74fde53e24ca5a3fe5397f8e8b41c59848301dd589b1d4c69ff94942b9344161"
+    },
+    {
+      "question_id": "ca24d243e19e421eafa3e7d466b8ec37",
+      "kind": "single-fragment",
+      "document_id": "document_46",
+      "question": "What's the total value of Recorded Investment for Agricultural Mortgage Loans at December 31, 2010? (in million)",
+      "table_ids": [
+        "document_46_table_0",
+        "document_46_table_1",
+        "document_46_table_2",
+        "document_46_table_3",
+        "document_46_table_4"
+      ],
+      "reference": "12751",
+      "program": "",
+      "table_evidence": [
+        "4-9-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "5287f47c6a0f9dae2d98ee64389ebeb7b0e17e64027885e5105f873507b5f280"
+    },
+    {
+      "question_id": "f8fc1e77e35d4f19b70bf32407b101b7",
+      "kind": "table-and-text",
+      "document_id": "document_47",
+      "question": "what was the five year average uncompounded annual return for the s&p 500?",
+      "table_ids": [
+        "document_47_table_0",
+        "document_47_table_1",
+        "document_47_table_2",
+        "document_47_table_3"
+      ],
+      "reference": 20.926,
+      "program": "subtract(2013,2008), subtract(204.63,const_100), divide(#1,#0)",
+      "table_evidence": [
+        "3-4-6"
+      ],
+      "text_evidence": [
+        71,
+        73
+      ],
+      "report_sha256": "6b1fa05ed5845d4982fe288d394749a291c4a40dac354e20904c20f8f9363eb2"
+    },
+    {
+      "question_id": "eb6d1d1b2e7a4748bd0ae37820d83738",
+      "kind": "multi-table",
+      "document_id": "document_48",
+      "question": "what's the total amount of Related parties of 2017, Beginning of year balance of 2017, and Net income Expense of 2017 ?",
+      "table_ids": [
+        "document_48_table_0",
+        "document_48_table_1",
+        "document_48_table_2",
+        "document_48_table_3",
+        "document_48_table_4"
+      ],
+      "reference": 26073.0,
+      "program": "add(7948.0,13118.0), add(#0,5007.0)",
+      "table_evidence": [
+        "4-3-1",
+        "2-1-1",
+        "4-14-1"
+      ],
+      "text_evidence": [
+        124,
+        124
+      ],
+      "report_sha256": "7adfe38ef5e77e20923117eee5a183d38bd26625208780321c221edb5158f1a5"
+    },
+    {
+      "question_id": "cc76d872bd574857b61d78da75b0061d",
+      "kind": "single-fragment",
+      "document_id": "document_49",
+      "question": "What was the Fair Value, end of period for Separate Account Assets for Year Ended December 31, 2009? (in million)",
+      "table_ids": [
+        "document_49_table_0",
+        "document_49_table_1",
+        "document_49_table_2",
+        "document_49_table_3"
+      ],
+      "reference": "12894",
+      "program": "",
+      "table_evidence": [
+        "3-16-2"
+      ],
+      "text_evidence": [],
+      "report_sha256": "bdedb087ee47bfec170693c273dc566626fd100015acefec83aa4e8624feb411"
+    },
+    {
+      "question_id": "8b5021e448af4df38d166a96c50d5d9c",
+      "kind": "table-and-text",
+      "document_id": "document_50",
+      "question": "in madison wi what was the ratio of the square feet excluded for which the leases do not commence until 2018 as of december 31 , 2017",
+      "table_ids": [
+        "document_50_table_0",
+        "document_50_table_1",
+        "document_50_table_2",
+        "document_50_table_3"
+      ],
+      "reference": 4.23288,
+      "program": "divide(309000,73000)",
+      "table_evidence": [
+        "0-6-1"
+      ],
+      "text_evidence": [
+        5
+      ],
+      "report_sha256": "c03ee832f7077b427613d775059e7f3fa793ea15bfe4f40435d28a589382dc8d"
+    },
+    {
+      "question_id": "7b07609af7624e3c8113f9ef1d0497f5",
+      "kind": "multi-table",
+      "document_id": "document_51",
+      "question": "What is the sum of Deposits Liabilities of Average Balance 2007, Customer relationships of AmountsRecognized as ofthe AcquisitionDate, and 2016 Sales Revenues Changes due to of Total ?",
+      "table_ids": [
+        "document_51_table_0",
+        "document_51_table_1",
+        "document_51_table_2"
+      ],
+      "reference": 721579.7,
+      "program": "add(717182.0,1008.7), add(#0,3389.0)",
+      "table_evidence": [
+        "0-10-3",
+        "2-1-2",
+        "1-10-4"
+      ],
+      "text_evidence": [
+        61,
+        37
+      ],
+      "report_sha256": "5925098a5475fcb9653627eaf04047599fc65d36d12542b029dd083040825057"
+    },
+    {
+      "question_id": "990bf6aa356e4ea7a70ccaba33321522",
+      "kind": "single-fragment",
+      "document_id": "document_52",
+      "question": "What was the total amount of Core funds from operations (Core FFO) attributable to common stockholders and unitholders in 2011? (in $ in thousands)",
+      "table_ids": [
+        "document_52_table_0",
+        "document_52_table_1",
+        "document_52_table_2"
+      ],
+      "reference": "196779",
+      "program": "",
+      "table_evidence": [
+        "0-25-5"
+      ],
+      "text_evidence": [],
+      "report_sha256": "5996a6c8d836d44d1bd933aaa468d35c3a54c78691c1a2c83c87a0d00bbc2ffc"
+    },
+    {
+      "question_id": "618676109e3b4b12be136bb797c56416",
+      "kind": "table-and-text",
+      "document_id": "document_53",
+      "question": "what was the percent of the ash in the current assets acquired",
+      "table_ids": [
+        "document_53_table_0",
+        "document_53_table_1",
+        "document_53_table_2"
+      ],
+      "reference": 0.8975,
+      "program": "divide(1725,1922)",
+      "table_evidence": [
+        "0-0-1"
+      ],
+      "text_evidence": [
+        12
+      ],
+      "report_sha256": "ca8261bb386685a6bf9e8f7b8bfe39d04e6ae790a41e3a5b59b7c1e18ab0b3da"
+    },
+    {
+      "question_id": "6757518997bc41bc822b5010c2596709",
+      "kind": "multi-table",
+      "document_id": "document_54",
+      "question": "What's the average of Net investment income of 2006, and Finance — Brokerage of December 31, 2007 Carrying amount ?",
+      "table_ids": [
+        "document_54_table_0",
+        "document_54_table_1",
+        "document_54_table_2",
+        "document_54_table_3",
+        "document_54_table_4"
+      ],
+      "reference": 1718.7,
+      "program": "add(2412.0,1025.4), divide(#0,const_2)",
+      "table_evidence": [
+        "2-11-2",
+        "4-4-4"
+      ],
+      "text_evidence": [
+        36
+      ],
+      "report_sha256": "1043e118ca8b34298a42199ab10c1fbb459c50d96a9a4f19e41310f0f3d186fe"
+    },
+    {
+      "question_id": "e6d9e80667b641d69e51a93a587426c5",
+      "kind": "single-fragment",
+      "document_id": "document_55",
+      "question": "What is the value of the Leverage at December 31,2007 as As the chart 1 shows? (in million)",
+      "table_ids": [
+        "document_55_table_0",
+        "document_55_table_1",
+        "document_55_table_2",
+        "document_55_table_3",
+        "document_55_table_4",
+        "document_55_table_5"
+      ],
+      "reference": "6.2",
+      "program": "",
+      "table_evidence": [
+        "1-24-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "0830dca3bf9db10ded46dc6b69056177b748208057eb4a9bf8aeebfd28048fed"
+    },
+    {
+      "question_id": "6932e91ce8194d0baea70967bdd5be4b",
+      "kind": "table-and-text",
+      "document_id": "document_56",
+      "question": "accrued interest represented how much of the ending balance in uncertain tax benefits as of december 31 , 2014?",
+      "table_ids": [
+        "document_56_table_0",
+        "document_56_table_1",
+        "document_56_table_2"
+      ],
+      "reference": 0.1158,
+      "program": "divide(258,2228)",
+      "table_evidence": [
+        "2-17-1"
+      ],
+      "text_evidence": [
+        24
+      ],
+      "report_sha256": "2f2c075001698602abb8863d7849cacf92165bb876b453f2ec28fd8dc92c9efa"
+    },
+    {
+      "question_id": "bbe533c8a2fc426ea7037e1701e8e534",
+      "kind": "multi-table",
+      "document_id": "document_57",
+      "question": "What's the average of Unobligated backlog of 2011, and Cash and cash equivalents at beginning of year of 2011 ?",
+      "table_ids": [
+        "document_57_table_0",
+        "document_57_table_1",
+        "document_57_table_2",
+        "document_57_table_3"
+      ],
+      "reference": 6257.0,
+      "program": "add(7155.0,5359.0), divide(#0,const_2)",
+      "table_evidence": [
+        "1-6-2",
+        "2-9-2"
+      ],
+      "text_evidence": [],
+      "report_sha256": "350c028d059b59d864776011d63482abb512ac9cadd225a2b20e31348319620c"
+    },
+    {
+      "question_id": "1ae7dc82e3134d16aeb214f43f13c6fb",
+      "kind": "single-fragment",
+      "document_id": "document_58",
+      "question": "What was the total amount of Increases (Decreases) Amount in terms of CECONY for Operating revenues? (in Millions)",
+      "table_ids": [
+        "document_58_table_0",
+        "document_58_table_1",
+        "document_58_table_2",
+        "document_58_table_3",
+        "document_58_table_4"
+      ],
+      "reference": "243",
+      "program": "",
+      "table_evidence": [
+        "3-2-1"
+      ],
+      "text_evidence": [],
+      "report_sha256": "0fcd55e12ec3b97cb7867791427b3a9a0f6e7a2cecdeaf50453ee027edf987d1"
+    },
+    {
+      "question_id": "6cfac859dec9443caf89c921ddd71abd",
+      "kind": "table-and-text",
+      "document_id": "document_59",
+      "question": "what will be the percentage decrease in operating leases from 2017 to 2018?",
+      "table_ids": [
+        "document_59_table_0",
+        "document_59_table_1",
+        "document_59_table_2",
+        "document_59_table_3"
+      ],
+      "reference": -0.36842,
+      "program": "subtract(118.8,188.1), divide(#0,188.1)",
+      "table_evidence": [
+        "2-1-1"
+      ],
+      "text_evidence": [
+        20,
+        21,
+        24
+      ],
+      "report_sha256": "5acca2238f99d67dae326fcb44d99b85ea3343b01d4876d6d44a5495a70023be"
+    },
+    {
+      "question_id": "d837d59c562d4643910aaef46f0c4404",
+      "kind": "multi-table",
+      "document_id": "document_60",
+      "question": "What is the average amount of Retail of AUM 2013, and Fixed income of AUM 2013 ?",
+      "table_ids": [
+        "document_60_table_0",
+        "document_60_table_1",
+        "document_60_table_2",
+        "document_60_table_3"
+      ],
+      "reference": 864981.5,
+      "program": "add(487777.0,1242186.0), divide(#0,const_2)",
+      "table_evidence": [
+        "2-2-2",
+        "3-3-2"
+      ],
+      "text_evidence": [],
+      "report_sha256": "0cd1f1bdf5a76823988b80d027da23d292ea7f0faa6cc366ee7cd9ba90c9ff80"
+    }
+  ]
+}
